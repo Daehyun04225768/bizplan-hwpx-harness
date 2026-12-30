@@ -3,7 +3,7 @@
 채팅창에 짧은 한 줄씩 붙여 넣어 사업계획서 HWPX 를 만드는 수업용 도구입니다.
 
 ## 내려받기
-1. 이 페이지의 초록색 **Code** 버튼 → **Download ZIP** (GitHub 계정 없이 됩니다).
+1. [ZIP 내려받기](https://github.com/Daehyun04225768/bizplan-hwpx-harness/archive/refs/heads/main.zip) — 이 페이지의 초록색 **Code** 버튼 → **Download ZIP** 과 같습니다. GitHub 계정 없이 됩니다.
 2. 압축을 풀고, Aerogravity에서 **파일 > 폴더 열기**로 `시작_가이드.md` 가 바로 보이는 폴더를 엽니다.
 
 ## 읽을 순서
