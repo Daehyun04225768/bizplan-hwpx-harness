@@ -2,13 +2,10 @@
 
 채팅창에 짧은 한 줄씩 붙여 넣어 사업계획서 HWPX 를 만드는 수업용 도구입니다.
 
-## 내려받기
-1. [ZIP 내려받기](https://github.com/Daehyun04225768/bizplan-hwpx-harness/archive/refs/heads/main.zip) — 이 페이지의 초록색 **Code** 버튼 → **Download ZIP** 과 같습니다. GitHub 계정 없이 됩니다.
-2. **압축을 풀기 전에** 받은 ZIP 파일을 마우스 오른쪽 버튼 → **속성** → 아래쪽 **차단 해제** 체크 → **확인**. 이것을 빼면 설치 스크립트가 "디지털 서명이 없습니다"라며 실행되지 않습니다.
-3. 압축을 풀고, Aerogravity에서 **파일 > 폴더 열기**로 `시작_가이드.md` 가 바로 보이는 폴더를 엽니다.
-
-## 먼저 있어야 하는 것
-- [Aerogravity](https://aerogravity.app), 한글, 인터넷, OpenRouter API 키와 크레딧
+## 시작하기
+1. [Aerogravity](https://aerogravity.app) 를 설치합니다. 한글, 인터넷, OpenRouter API 키와 크레딧도 필요합니다.
+2. Aerogravity에서 새 빈 폴더를 열고 OpenRouter API 키를 입력합니다.
+3. **[시작_가이드.md](시작_가이드.md) 를 이 페이지에서 열고** 순서대로 채팅창에 붙여 넣습니다. 내려받기(`git clone`)와 설치도 채팅에서 합니다.
 
 ## 읽을 순서
 - `시작_가이드.md` — 준비와 전체 순서

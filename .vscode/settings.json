@@ -1,0 +1,4 @@
+{
+  "aerogravity.openrouter.defaultModel": "z-ai/glm-5.3",
+  "aerogravity.history.maxTokens": 300000
+}
